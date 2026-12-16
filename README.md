@@ -82,4 +82,4 @@ React · TypeScript · Node.js server agent · Nginx · MariaDB · Let's Encrypt
 
 © 山. All rights reserved. Viewing this showcase is permitted; copying, using, reselling, or redistributing any part of this project without a paid commercial license is prohibited. See `LICENSE-NOTICE`.
 
-📩 Contact for licensing: **postmaster@nimbuscloudconsole.xyz**
+📩 Contact for licensing: **shenonyx@proton.me**
